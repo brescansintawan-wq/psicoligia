@@ -1,0 +1,2 @@
+# psicoligia
+projeto da escola
